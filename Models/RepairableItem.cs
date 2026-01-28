@@ -27,7 +27,9 @@ namespace MadnathRepairGame.Models
         public int Diffculty { get; set; }
         public double QLCurrent { get; set; }
         public double QLStarting { get; set; }
+        public string QLCurrentFormatted => string.Format("{0:0.000000000000}", QLCurrent);
         public double DmgCurrent { get; set; }
+        public string DmgCurrentFormatted => string.Format("{0:0.000000000000}", DmgCurrent);
         public double DmgStarting { get; set; }
         public ItemRarity ItemRarity { get; set; }
         public int NpcID { get; set; }
